@@ -1,11 +1,11 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-04T09:59:51+08:00",
+  "updated_at": "2026-12-05T01:56:00+08:00",
   "joined": "2025-09-03",
   "followers": 20,
   "public_repositories": 33,
   "nonfork_repositories": 20,
-  "total_stars": 235,
+  "total_stars": 236,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
     "2026-IM2C": 1,
@@ -26,7 +26,7 @@
     "TechX-Shude-Mood-Barometer": 5,
     "To-do-list": 10,
     "VanillaMapMod-ZH": 0,
-    "wechat-asr-bridge": 87
+    "wechat-asr-bridge": 88
   },
   "repository_stars": {
     "2022-HiMCM": 4,
@@ -61,7 +61,7 @@
     "To-do-list": 10,
     "uptime-kuma": 0,
     "VanillaMapMod-ZH": 0,
-    "wechat-asr-bridge": 87
+    "wechat-asr-bridge": 88
   },
   "language_bytes": {
     "Python": 6732891,
