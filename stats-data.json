@@ -1,11 +1,11 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-07T01:51:20+08:00",
+  "updated_at": "2026-12-08T06:49:46+08:00",
   "joined": "2025-09-03",
   "followers": 20,
-  "public_repositories": 33,
-  "nonfork_repositories": 20,
-  "total_stars": 236,
+  "public_repositories": 34,
+  "nonfork_repositories": 21,
+  "total_stars": 237,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
     "2026-IM2C": 1,
@@ -13,6 +13,7 @@
     "AI-News": 7,
     "AIpet-Murasame": 82,
     "CAS-NoiseMap-Web": 9,
+    "clash-rules": 0,
     "Codex-CAS-Web": 1,
     "IC2-Nuclear-Reactor-Optimizer": 6,
     "KSA-Babel": 2,
@@ -26,7 +27,7 @@
     "TechX-Shude-Mood-Barometer": 5,
     "To-do-list": 10,
     "VanillaMapMod-ZH": 0,
-    "wechat-asr-bridge": 88
+    "wechat-asr-bridge": 89
   },
   "repository_stars": {
     "2022-HiMCM": 4,
@@ -38,6 +39,7 @@
     "Borea": 0,
     "CAS-NoiseMap-Web": 9,
     "chinese-independent-developer": 0,
+    "clash-rules": 0,
     "Codex-CAS-Web": 1,
     "content-index": 0,
     "czkawka": 0,
@@ -61,10 +63,10 @@
     "To-do-list": 10,
     "uptime-kuma": 0,
     "VanillaMapMod-ZH": 0,
-    "wechat-asr-bridge": 88
+    "wechat-asr-bridge": 89
   },
   "language_bytes": {
-    "Python": 6732891,
+    "Python": 6738608,
     "HTML": 2916774,
     "TeX": 1789885,
     "C#": 1048686,
@@ -102,13 +104,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 1992,
+    "total": 2006,
     "start": "2025-12-07",
-    "end": "2026-12-06",
-    "current_streak": 0,
+    "end": "2026-12-07",
+    "current_streak": 1,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.457534246575342,
+    "average_day": 5.48087431693989,
     "days": [
       {
         "date": "2025-12-07",
@@ -1934,6 +1936,11 @@
         "date": "2026-12-06",
         "level": 0,
         "count": 0
+      },
+      {
+        "date": "2026-12-07",
+        "level": 1,
+        "count": 14
       }
     ]
   },
