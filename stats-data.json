@@ -1,6 +1,6 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-08T06:49:46+08:00",
+  "updated_at": "2026-12-09T05:20:57+08:00",
   "joined": "2025-09-03",
   "followers": 20,
   "public_repositories": 34,
@@ -104,13 +104,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2006,
+    "total": 2009,
     "start": "2025-12-07",
-    "end": "2026-12-07",
-    "current_streak": 1,
+    "end": "2026-12-08",
+    "current_streak": 0,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.48087431693989,
+    "average_day": 5.474114441416893,
     "days": [
       {
         "date": "2025-12-07",
@@ -1940,7 +1940,12 @@
       {
         "date": "2026-12-07",
         "level": 1,
-        "count": 14
+        "count": 17
+      },
+      {
+        "date": "2026-12-08",
+        "level": 0,
+        "count": 0
       }
     ]
   },
