@@ -3,9 +3,28 @@ import json
 from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
-from update_stats import validate_calendar_days
+from update_stats import USER, validate_calendar_days
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def validate_featured_projects(readme, repository_stars):
+    header = '| Project | What it does | Stars |\n| :--- | :--- | ---: |'
+    _, found, table = readme.partition(header)
+    assert found, 'Missing featured project table'
+    rows = table.split('\n\n', 1)[0].strip().splitlines()
+    assert rows, 'Expected at least one featured project'
+    for row in rows:
+        columns = row.strip().strip('|').split('|')
+        assert len(columns) == 3, f'Invalid featured project row: {row}'
+        project = re.search(rf'\]\(https://github\.com/{USER}/([^/)]+)\)', columns[0])
+        assert project, f'Missing featured project link: {columns[0]}'
+        repo = project[1]
+        assert repo in repository_stars, f'Missing repository data: {repo}'
+        stars = re.fullmatch(rf'\[★\s+(\d+)\]\(https://github\.com/{USER}/{re.escape(repo)}/stargazers\)',
+                             columns[2].strip())
+        assert stars, f'Invalid star link: {repo}'
+        assert int(stars[1]) == repository_stars[repo], f'Stale star count: {repo}'
 
 
 def validate():
@@ -31,10 +50,7 @@ def validate():
     readme = (ROOT / 'README.md').read_text(encoding='utf-8')
     assert 'mailto:zhengxinpang0@gmail.com' in readme
     assert not re.search(r'\bstudent\b', readme, re.I)
-    stars = re.findall(r'\[★\s+(\d+)\]\(https://github.com/kuxiaowo/([^/]+)/stargazers\)', readme)
-    assert len(stars) == 6, 'Expected six featured project star counts'
-    for value, repo in stars:
-        assert int(value) == data['repository_stars'][repo], f'Stale star count: {repo}'
+    validate_featured_projects(readme, data['repository_stars'])
     for path in re.findall(r'(?:src|srcset)="(\./[^"]+)"', readme):
         assert (ROOT / path).is_file(), f'Missing asset: {path}'
     for asset in (ROOT / 'assets').glob('*.svg'):
