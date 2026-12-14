@@ -90,6 +90,29 @@ class CalendarTests(unittest.TestCase):
                     validate_stats.validate()
 
 
+class FeaturedProjectTests(unittest.TestCase):
+    header = '| Project | What it does | Stars |\n| :--- | :--- | ---: |\n'
+    row = '| **[App](https://github.com/kuxiaowo/app)** | Demo | [★ 2](https://github.com/kuxiaowo/app/stargazers) |'
+    stars = {'app': 2, 'other': 2}
+
+    def test_project_count_follows_table(self):
+        other = self.row.replace('/app', '/other')
+        for rows in [self.row, self.row + '\n' + other]:
+            with self.subTest(rows=rows):
+                validate_stats.validate_featured_projects(self.header + rows, self.stars)
+
+    def test_empty_table_is_rejected(self):
+        with self.assertRaisesRegex(AssertionError, 'at least one'):
+            validate_stats.validate_featured_projects(self.header + '\n', self.stars)
+
+    def test_each_project_needs_its_own_current_star_link(self):
+        for invalid in [self.row.replace('★ 2', '★ 3'),
+                        self.row.replace('/app/stargazers', '/other/stargazers'),
+                        self.row.split('[★')[0] + ' |']:
+            with self.subTest(row=invalid), self.assertRaises(AssertionError):
+                validate_stats.validate_featured_projects(self.header + invalid, self.stars)
+
+
 class ScheduledRefreshTests(unittest.TestCase):
     def test_same_shanghai_day_is_skipped(self):
         now = datetime(2026, 11, 3, 17, 17, tzinfo=publish_stats.SHANGHAI)
