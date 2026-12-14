@@ -1,11 +1,11 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-13T09:09:12+08:00",
+  "updated_at": "2026-12-15T07:54:52+08:00",
   "joined": "2025-09-03",
   "followers": 20,
   "public_repositories": 34,
-  "nonfork_repositories": 21,
-  "total_stars": 239,
+  "nonfork_repositories": 20,
+  "total_stars": 150,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
     "2026-IM2C": 1,
@@ -26,8 +26,7 @@
     "NetHub-Campus-Wiki": 10,
     "TechX-Shude-Mood-Barometer": 5,
     "To-do-list": 10,
-    "VanillaMapMod-ZH": 0,
-    "wechat-asr-bridge": 89
+    "VanillaMapMod-ZH": 0
   },
   "repository_stars": {
     "2022-HiMCM": 4,
@@ -42,6 +41,7 @@
     "clash-rules": 0,
     "Codex-CAS-Web": 1,
     "content-index": 0,
+    "content-index-releases": 0,
     "czkawka": 0,
     "IC2-Nuclear-Reactor-Optimizer": 6,
     "KSA-Babel": 2,
@@ -62,18 +62,17 @@
     "TechX-Shude-Mood-Barometer": 5,
     "To-do-list": 10,
     "uptime-kuma": 0,
-    "VanillaMapMod-ZH": 0,
-    "wechat-asr-bridge": 89
+    "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 6738608,
+    "Python": 6483086,
     "HTML": 2916774,
     "TeX": 1789885,
-    "C#": 1048686,
-    "JavaScript": 958989,
+    "C#": 1078822,
+    "JavaScript": 929146,
     "TypeScript": 351876,
     "CSS": 335932,
-    "PowerShell": 54687,
+    "PowerShell": 48626,
     "C++": 36038,
     "Shell": 33428,
     "Lua": 13464,
@@ -104,13 +103,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2009,
+    "total": 2029,
     "start": "2025-12-14",
-    "end": "2026-12-13",
-    "current_streak": 0,
+    "end": "2026-12-14",
+    "current_streak": 2,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.504109589041096,
+    "average_day": 5.543715846994536,
     "days": [
       {
         "date": "2025-12-14",
@@ -1934,8 +1933,13 @@
       },
       {
         "date": "2026-12-13",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 16
+      },
+      {
+        "date": "2026-12-14",
+        "level": 1,
+        "count": 4
       }
     ]
   },
