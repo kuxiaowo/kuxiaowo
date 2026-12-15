@@ -1,17 +1,17 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-15T07:54:52+08:00",
+  "updated_at": "2026-12-16T04:20:22+08:00",
   "joined": "2025-09-03",
   "followers": 20,
-  "public_repositories": 34,
+  "public_repositories": 35,
   "nonfork_repositories": 20,
-  "total_stars": 150,
+  "total_stars": 149,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
     "2026-IM2C": 1,
     "AC-Forza-Telemetry-Bridge": 2,
     "AI-News": 7,
-    "AIpet-Murasame": 82,
+    "AIpet-Murasame": 81,
     "CAS-NoiseMap-Web": 9,
     "clash-rules": 0,
     "Codex-CAS-Web": 1,
@@ -33,7 +33,7 @@
     "2026-IM2C": 1,
     "AC-Forza-Telemetry-Bridge": 2,
     "AI-News": 7,
-    "AIpet-Murasame": 82,
+    "AIpet-Murasame": 81,
     "AIpet-Murasame-sensei-contrib": 1,
     "Borea": 0,
     "CAS-NoiseMap-Web": 9,
@@ -55,6 +55,7 @@
     "MB-data-reader": 0,
     "NetHub-Accounts": 1,
     "NetHub-Campus-Wiki": 10,
+    "NSFW": 0,
     "qView": 0,
     "rea": 0,
     "screenpipe-Chinese": 1,
@@ -65,7 +66,7 @@
     "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 6483086,
+    "Python": 6485120,
     "HTML": 2916774,
     "TeX": 1789885,
     "C#": 1078822,
@@ -103,13 +104,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2029,
+    "total": 2030,
     "start": "2025-12-14",
-    "end": "2026-12-14",
-    "current_streak": 2,
+    "end": "2026-12-15",
+    "current_streak": 3,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.543715846994536,
+    "average_day": 5.53133514986376,
     "days": [
       {
         "date": "2025-12-14",
@@ -1940,6 +1941,11 @@
         "date": "2026-12-14",
         "level": 1,
         "count": 4
+      },
+      {
+        "date": "2026-12-15",
+        "level": 1,
+        "count": 1
       }
     ]
   },
