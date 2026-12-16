@@ -1,10 +1,10 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-16T04:20:22+08:00",
+  "updated_at": "2026-12-17T03:26:39+08:00",
   "joined": "2025-09-03",
   "followers": 20,
-  "public_repositories": 35,
-  "nonfork_repositories": 20,
+  "public_repositories": 36,
+  "nonfork_repositories": 21,
   "total_stars": 149,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
@@ -16,6 +16,7 @@
     "clash-rules": 0,
     "Codex-CAS-Web": 1,
     "IC2-Nuclear-Reactor-Optimizer": 6,
+    "InkYard": 0,
     "KSA-Babel": 2,
     "KSA-CHINESE": 4,
     "kuxiaowo": 0,
@@ -44,6 +45,7 @@
     "content-index-releases": 0,
     "czkawka": 0,
     "IC2-Nuclear-Reactor-Optimizer": 6,
+    "InkYard": 0,
     "KSA-Babel": 2,
     "KSA-CHINESE": 4,
     "kuxiaowo": 0,
@@ -66,21 +68,21 @@
     "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 6485120,
-    "HTML": 2916774,
+    "Python": 6687627,
+    "HTML": 2944578,
     "TeX": 1789885,
     "C#": 1078822,
-    "JavaScript": 929146,
+    "JavaScript": 1005535,
+    "CSS": 379382,
     "TypeScript": 351876,
-    "CSS": 335932,
-    "PowerShell": 48626,
+    "PowerShell": 53818,
+    "Batchfile": 41207,
     "C++": 36038,
-    "Shell": 33428,
+    "Shell": 35010,
     "Lua": 13464,
     "Objective-C": 7429,
     "PLpgSQL": 1165,
     "Mako": 1063,
-    "Batchfile": 782,
     "NSIS": 650,
     "BBCode": 150
   },
@@ -95,8 +97,8 @@
     "C++": "#f34b7d",
     "CSS": "#663399",
     "TypeScript": "#3178c6",
-    "C#": "#7355dd",
     "Batchfile": "#C1F12E",
+    "C#": "#7355dd",
     "BBCode": "#CAFF42",
     "Lua": "#000080",
     "Mako": "#7e858d",
@@ -104,13 +106,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2030,
+    "total": 2065,
     "start": "2025-12-14",
-    "end": "2026-12-15",
-    "current_streak": 3,
+    "end": "2026-12-16",
+    "current_streak": 4,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.53133514986376,
+    "average_day": 5.611413043478261,
     "days": [
       {
         "date": "2025-12-14",
@@ -1945,7 +1947,12 @@
       {
         "date": "2026-12-15",
         "level": 1,
-        "count": 1
+        "count": 15
+      },
+      {
+        "date": "2026-12-16",
+        "level": 2,
+        "count": 21
       }
     ]
   },
