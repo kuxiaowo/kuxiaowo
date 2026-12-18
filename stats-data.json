@@ -1,6 +1,6 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-17T03:26:39+08:00",
+  "updated_at": "2026-12-18T14:35:21+08:00",
   "joined": "2025-09-03",
   "followers": 20,
   "public_repositories": 36,
@@ -68,20 +68,19 @@
     "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 6687627,
-    "HTML": 2944578,
+    "Python": 5967646,
+    "HTML": 2913903,
     "TeX": 1789885,
     "C#": 1078822,
-    "JavaScript": 1005535,
-    "CSS": 379382,
+    "JavaScript": 890827,
+    "CSS": 393931,
     "TypeScript": 351876,
     "PowerShell": 53818,
-    "Batchfile": 41207,
+    "Batchfile": 41431,
     "C++": 36038,
-    "Shell": 35010,
+    "Shell": 34988,
     "Lua": 13464,
     "Objective-C": 7429,
-    "PLpgSQL": 1165,
     "Mako": 1063,
     "NSIS": 650,
     "BBCode": 150
@@ -102,17 +101,16 @@
     "BBCode": "#CAFF42",
     "Lua": "#000080",
     "Mako": "#7e858d",
-    "PLpgSQL": "#336790",
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2065,
+    "total": 2094,
     "start": "2025-12-14",
-    "end": "2026-12-16",
-    "current_streak": 4,
+    "end": "2026-12-18",
+    "current_streak": 0,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.611413043478261,
+    "average_day": 5.65945945945946,
     "days": [
       {
         "date": "2025-12-14",
@@ -1953,6 +1951,16 @@
         "date": "2026-12-16",
         "level": 2,
         "count": 21
+      },
+      {
+        "date": "2026-12-17",
+        "level": 2,
+        "count": 29
+      },
+      {
+        "date": "2026-12-18",
+        "level": 0,
+        "count": 0
       }
     ]
   },
