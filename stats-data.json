@@ -1,6 +1,6 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-21T15:16:27+08:00",
+  "updated_at": "2026-12-22T02:54:57+08:00",
   "joined": "2025-09-03",
   "followers": 20,
   "public_repositories": 37,
@@ -70,17 +70,17 @@
     "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 6004038,
+    "Python": 6059444,
     "HTML": 2917705,
     "TeX": 1789885,
     "C#": 1078822,
     "JavaScript": 902431,
     "CSS": 404421,
     "TypeScript": 351876,
-    "PowerShell": 55014,
+    "PowerShell": 56425,
     "Batchfile": 41431,
     "C++": 36038,
-    "Shell": 34988,
+    "Shell": 35403,
     "Lua": 13464,
     "Objective-C": 7429,
     "Mako": 1063,
@@ -106,13 +106,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2113,
+    "total": 2138,
     "start": "2025-12-21",
     "end": "2026-12-21",
     "current_streak": 2,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.773224043715847,
+    "average_day": 5.841530054644808,
     "days": [
       {
         "date": "2025-12-21",
@@ -1941,8 +1941,8 @@
       },
       {
         "date": "2026-12-21",
-        "level": 1,
-        "count": 9
+        "level": 2,
+        "count": 34
       }
     ]
   },
