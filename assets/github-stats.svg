@@ -1,42 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="835" viewBox="0 0 880 835" role="img" aria-labelledby="title desc">
 <title id="title">kuxiaowo GitHub statistics</title>
-<desc id="desc">149 stars across public non-fork repositories; 20 followers; 2113 contributions in the displayed year. Language share uses GitHub code bytes. Dated snapshot.</desc>
+<desc id="desc">149 stars across public non-fork repositories; 20 followers; 2138 contributions in the displayed year. Language share uses GitHub code bytes. Dated snapshot.</desc>
 <style>:root{--bg:#ffffff;--fg:#1f2328;--muted:#59636e;--line:#d1d9e0;--link:#0969da;--zero:#ebedf0}@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--muted:#919ba6;--line:#30363d;--link:#79b8ff;--zero:#d6ddd8}}text{font-family:Segoe UI,Arial,sans-serif;fill:var(--fg)}.muted{fill:var(--muted)}.accent{fill:var(--link)}.empty{fill:var(--zero)}</style>
 <rect width="880" height="835" fill="var(--bg)" rx="10"/>
 <text x="24" y="42" font-size="30" class="accent" font-weight="600" text-anchor="start">kuxiaowo</text>
 <text x="24" y="70" font-size="17" class="muted" font-weight="400" text-anchor="start">Joined Sep 2025 · 20 followers · 37 public repos</text>
 <text x="24" y="116" font-size="28" class="" font-weight="600" text-anchor="start">★ 149</text>
 <text x="24" y="139" font-size="15" class="muted" font-weight="400" text-anchor="start">Stars · 22 public non-fork repos</text>
-<text x="495" y="116" font-size="28" class="" font-weight="600" text-anchor="start">2,113</text>
+<text x="495" y="116" font-size="28" class="" font-weight="600" text-anchor="start">2,138</text>
 <text x="495" y="139" font-size="15" class="muted" font-weight="400" text-anchor="start">Contributions · last year</text>
 <path d="M24 160H856" stroke="var(--line)"/>
 <text x="24" y="193" font-size="21" class="accent" font-weight="600" text-anchor="start">Most used languages · 16 detected</text>
 <text x="24" y="217" font-size="15" class="muted" font-weight="400" text-anchor="start">By code size in public non-fork repositories</text>
-<rect x="24.00" y="235" width="366.24" height="11" fill="#3572A5"><title>Python: 44.02%</title></rect>
-<rect x="390.24" y="235" width="177.98" height="11" fill="#e34c26"><title>HTML: 21.39%</title></rect>
-<rect x="568.22" y="235" width="109.18" height="11" fill="#3D6117"><title>TeX: 13.12%</title></rect>
-<rect x="677.41" y="235" width="65.81" height="11" fill="#7355dd"><title>C#: 7.91%</title></rect>
-<rect x="743.21" y="235" width="55.05" height="11" fill="#f1e05a"><title>JavaScript: 6.62%</title></rect>
-<rect x="798.26" y="235" width="24.67" height="11" fill="#663399"><title>CSS: 2.97%</title></rect>
-<rect x="822.93" y="235" width="33.07" height="11" fill="#8b949e"><title>Other: 3.97%</title></rect>
+<rect x="24.00" y="235" width="368.08" height="11" fill="#3572A5"><title>Python: 44.24%</title></rect>
+<rect x="392.08" y="235" width="177.24" height="11" fill="#e34c26"><title>HTML: 21.30%</title></rect>
+<rect x="569.32" y="235" width="108.73" height="11" fill="#3D6117"><title>TeX: 13.07%</title></rect>
+<rect x="678.04" y="235" width="65.53" height="11" fill="#7355dd"><title>C#: 7.88%</title></rect>
+<rect x="743.57" y="235" width="54.82" height="11" fill="#f1e05a"><title>JavaScript: 6.59%</title></rect>
+<rect x="798.39" y="235" width="24.57" height="11" fill="#663399"><title>CSS: 2.95%</title></rect>
+<rect x="822.96" y="235" width="33.04" height="11" fill="#8b949e"><title>Other: 3.97%</title></rect>
 <circle cx="29.0" cy="269" r="5" fill="#3572A5"/>
 <text x="43.0" y="275" font-size="17" class="" font-weight="400" text-anchor="start">Python</text>
-<text x="428.0" y="275" font-size="17" class="muted" font-weight="400" text-anchor="end">44.02%</text>
+<text x="428.0" y="275" font-size="17" class="muted" font-weight="400" text-anchor="end">44.24%</text>
 <circle cx="452.0" cy="269" r="5" fill="#e34c26"/>
 <text x="466.0" y="275" font-size="17" class="" font-weight="400" text-anchor="start">HTML</text>
-<text x="851.0" y="275" font-size="17" class="muted" font-weight="400" text-anchor="end">21.39%</text>
+<text x="851.0" y="275" font-size="17" class="muted" font-weight="400" text-anchor="end">21.30%</text>
 <circle cx="29.0" cy="298" r="5" fill="#3D6117"/>
 <text x="43.0" y="304" font-size="17" class="" font-weight="400" text-anchor="start">TeX</text>
-<text x="428.0" y="304" font-size="17" class="muted" font-weight="400" text-anchor="end">13.12%</text>
+<text x="428.0" y="304" font-size="17" class="muted" font-weight="400" text-anchor="end">13.07%</text>
 <circle cx="452.0" cy="298" r="5" fill="#7355dd"/>
 <text x="466.0" y="304" font-size="17" class="" font-weight="400" text-anchor="start">C#</text>
-<text x="851.0" y="304" font-size="17" class="muted" font-weight="400" text-anchor="end">7.91%</text>
+<text x="851.0" y="304" font-size="17" class="muted" font-weight="400" text-anchor="end">7.88%</text>
 <circle cx="29.0" cy="327" r="5" fill="#f1e05a"/>
 <text x="43.0" y="333" font-size="17" class="" font-weight="400" text-anchor="start">JavaScript</text>
-<text x="428.0" y="333" font-size="17" class="muted" font-weight="400" text-anchor="end">6.62%</text>
+<text x="428.0" y="333" font-size="17" class="muted" font-weight="400" text-anchor="end">6.59%</text>
 <circle cx="452.0" cy="327" r="5" fill="#663399"/>
 <text x="466.0" y="333" font-size="17" class="" font-weight="400" text-anchor="start">CSS</text>
-<text x="851.0" y="333" font-size="17" class="muted" font-weight="400" text-anchor="end">2.97%</text>
+<text x="851.0" y="333" font-size="17" class="muted" font-weight="400" text-anchor="end">2.95%</text>
 <circle cx="29.0" cy="356" r="5" fill="#8b949e"/>
 <text x="43.0" y="362" font-size="17" class="" font-weight="400" text-anchor="start">Other</text>
 <text x="428.0" y="362" font-size="17" class="muted" font-weight="400" text-anchor="end">3.97%</text>
@@ -50,7 +50,7 @@
 <text x="520" y="553" font-size="14" class="muted" font-weight="400" text-anchor="start">Highest in one day</text>
 <text x="520" y="580" font-size="22" class="" font-weight="600" text-anchor="start">142</text>
 <text x="700" y="553" font-size="14" class="muted" font-weight="400" text-anchor="start">Average per day</text>
-<text x="700" y="580" font-size="22" class="" font-weight="600" text-anchor="start">5.77</text>
+<text x="700" y="580" font-size="22" class="" font-weight="600" text-anchor="start">5.84</text>
 <g><title>2025-12-21: 0 contributions</title>
 <path d="M114.0,471.6l10.56,4.4l-10.56,4.4l-10.56,-4.4Z" class="empty"/></g>
 <g><title>2025-12-22: 2 contributions</title>
@@ -1403,11 +1403,11 @@
 <path d="M702.0,726.4992957893198l-10.56,-4.4v18.90070421068014l10.56,4.4Z" fill="#9be9a8"/>
 <path d="M702.0,726.4992957893198l-10.56,-4.4v18.90070421068014l10.56,4.4Z" fill="#000" opacity=".22"/>
 <path d="M702.0,717.6992957893199l10.56,4.4l-10.56,4.4l-10.56,-4.4Z" fill="#9be9a8"/></g>
-<g><title>2026-12-21: 9 contributions</title>
-<path d="M726.0,730.3087708105717l10.56,-4.4v15.09122918942835l-10.56,4.4Z" fill="#9be9a8"/>
-<path d="M726.0,730.3087708105717l-10.56,-4.4v15.09122918942835l10.56,4.4Z" fill="#9be9a8"/>
-<path d="M726.0,730.3087708105717l-10.56,-4.4v15.09122918942835l10.56,4.4Z" fill="#000" opacity=".22"/>
-<path d="M726.0,721.5087708105717l10.56,4.4l-10.56,4.4l-10.56,-4.4Z" fill="#9be9a8"/></g>
+<g><title>2026-12-21: 34 contributions</title>
+<path d="M726.0,717.9552241173495l10.56,-4.4v27.444775882650447l-10.56,4.4Z" fill="#40c463"/>
+<path d="M726.0,717.9552241173495l-10.56,-4.4v27.444775882650447l10.56,4.4Z" fill="#40c463"/>
+<path d="M726.0,717.9552241173495l-10.56,-4.4v27.444775882650447l10.56,4.4Z" fill="#000" opacity=".22"/>
+<path d="M726.0,709.1552241173496l10.56,4.4l-10.56,4.4l-10.56,-4.4Z" fill="#40c463"/></g>
 <g><title>2026-11-28: 10 contributions</title>
 <path d="M618.0,734.6006327967089l10.56,-4.4v15.799367203291157l-10.56,4.4Z" fill="#9be9a8"/>
 <path d="M618.0,734.6006327967089l-10.56,-4.4v15.799367203291157l10.56,4.4Z" fill="#9be9a8"/>
@@ -1449,5 +1449,5 @@
 <text x="145" y="794" font-size="12" class="muted" font-weight="400" text-anchor="start">More</text>
 <text x="856" y="794" font-size="13" class="muted" font-weight="400" text-anchor="end">Height follows daily contributions</text>
 <text x="24" y="821" font-size="13" class="muted" font-weight="400" text-anchor="start">Contributions include commits, issues, pull requests and reviews.</text>
-<text x="856" y="821" font-size="13" class="muted" font-weight="400" text-anchor="end">Snapshot · 2026-12-21</text>
+<text x="856" y="821" font-size="13" class="muted" font-weight="400" text-anchor="end">Snapshot · 2026-12-22</text>
 </svg>
