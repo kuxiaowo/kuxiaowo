@@ -1,10 +1,10 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-20T14:18:52+08:00",
+  "updated_at": "2026-12-21T15:16:27+08:00",
   "joined": "2025-09-03",
   "followers": 20,
-  "public_repositories": 36,
-  "nonfork_repositories": 21,
+  "public_repositories": 37,
+  "nonfork_repositories": 22,
   "total_stars": 149,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
@@ -15,6 +15,7 @@
     "CAS-NoiseMap-Web": 9,
     "clash-rules": 0,
     "Codex-CAS-Web": 1,
+    "GPTalk-LAN": 0,
     "IC2-Nuclear-Reactor-Optimizer": 6,
     "InkYard": 0,
     "KSA-Babel": 2,
@@ -44,6 +45,7 @@
     "content-index": 0,
     "content-index-releases": 0,
     "czkawka": 0,
+    "GPTalk-LAN": 0,
     "IC2-Nuclear-Reactor-Optimizer": 6,
     "InkYard": 0,
     "KSA-Babel": 2,
@@ -68,14 +70,14 @@
     "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 5967646,
-    "HTML": 2913903,
+    "Python": 6004038,
+    "HTML": 2917705,
     "TeX": 1789885,
     "C#": 1078822,
-    "JavaScript": 890827,
-    "CSS": 393931,
+    "JavaScript": 902431,
+    "CSS": 404421,
     "TypeScript": 351876,
-    "PowerShell": 53818,
+    "PowerShell": 55014,
     "Batchfile": 41431,
     "C++": 36038,
     "Shell": 34988,
@@ -104,13 +106,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2092,
+    "total": 2113,
     "start": "2025-12-21",
-    "end": "2026-12-20",
-    "current_streak": 1,
+    "end": "2026-12-21",
+    "current_streak": 2,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.7315068493150685,
+    "average_day": 5.773224043715847,
     "days": [
       {
         "date": "2025-12-21",
@@ -1935,7 +1937,12 @@
       {
         "date": "2026-12-20",
         "level": 1,
-        "count": 1
+        "count": 13
+      },
+      {
+        "date": "2026-12-21",
+        "level": 1,
+        "count": 9
       }
     ]
   },
