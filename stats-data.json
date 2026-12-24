@@ -1,11 +1,11 @@
 {
   "username": "kuxiaowo",
-  "updated_at": "2026-12-24T00:35:45+08:00",
+  "updated_at": "2026-12-25T00:27:54+08:00",
   "joined": "2025-09-03",
   "followers": 20,
   "public_repositories": 37,
   "nonfork_repositories": 22,
-  "total_stars": 149,
+  "total_stars": 150,
   "nonfork_repository_stars": {
     "2022-HiMCM": 4,
     "2026-IM2C": 1,
@@ -19,7 +19,7 @@
     "IC2-Nuclear-Reactor-Optimizer": 6,
     "InkYard": 0,
     "KSA-Babel": 2,
-    "KSA-CHINESE": 4,
+    "KSA-CHINESE": 5,
     "kuxiaowo": 0,
     "Local-Media-AI-Library": 6,
     "MapChanger-Unity6": 0,
@@ -49,7 +49,7 @@
     "IC2-Nuclear-Reactor-Optimizer": 6,
     "InkYard": 0,
     "KSA-Babel": 2,
-    "KSA-CHINESE": 4,
+    "KSA-CHINESE": 5,
     "kuxiaowo": 0,
     "Local-Media-AI-Library": 6,
     "localsend": 0,
@@ -70,14 +70,14 @@
     "VanillaMapMod-ZH": 0
   },
   "language_bytes": {
-    "Python": 6161020,
+    "Python": 6182590,
     "HTML": 2918775,
     "TeX": 1789885,
-    "C#": 1078822,
+    "C#": 1103895,
     "JavaScript": 907761,
     "CSS": 408459,
     "TypeScript": 351876,
-    "PowerShell": 56425,
+    "PowerShell": 56288,
     "Batchfile": 41431,
     "C++": 36038,
     "Shell": 35403,
@@ -106,13 +106,13 @@
     "NSIS": "#8b949e"
   },
   "contributions": {
-    "total": 2193,
+    "total": 2207,
     "start": "2025-12-21",
-    "end": "2026-12-23",
-    "current_streak": 4,
+    "end": "2026-12-24",
+    "current_streak": 5,
     "longest_streak": 38,
     "highest_day": 142,
-    "average_day": 5.959239130434782,
+    "average_day": 5.981029810298103,
     "days": [
       {
         "date": "2025-12-21",
@@ -1953,6 +1953,11 @@
         "date": "2026-12-23",
         "level": 1,
         "count": 18
+      },
+      {
+        "date": "2026-12-24",
+        "level": 1,
+        "count": 14
       }
     ]
   },
